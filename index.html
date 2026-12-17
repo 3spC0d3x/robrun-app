@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rob Run · GhostKit</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="rr">ROB RUN</span> <b>·</b> GHOST<b>//</b>KIT <small>v0.3</small></div>
+  <nav class="nav" aria-label="Secciones">
+    <button type="button" data-tab="inicio">Inicio</button>
+    <button type="button" data-tab="clan">Clan</button>
+    <button type="button" data-tab="mapa">Mapa</button>
+    <button type="button" data-tab="objetos">Objetos</button>
+    <button type="button" data-tab="golpes">Golpes</button>
+    <button type="button" data-tab="envios">Envíos</button>
+    <button type="button" data-tab="carcel">Cárcel</button>
+    <button type="button" data-tab="botin">Botín</button>
+    <button type="button" data-tab="ruleta">Ruleta</button>
+    <button type="button" data-tab="mesas">Mesas</button>
+    <button type="button" data-tab="cargo">Cargo</button>
+    <button type="button" data-tab="colecciones">Colecciones</button>
+    <button type="button" data-tab="armas">Armas</button>
+    <button type="button" data-tab="comparar">Comparar</button>
+    <button type="button" data-tab="servidores">Servidores</button>
+    <button type="button" data-tab="jugadores">Jugadores</button>
+    <button type="button" data-tab="larry">Distritos</button>
+  </nav>
+</header>
+
+<main id="view" class="view" tabindex="-1"></main>
+
+<footer class="foot">
+  <span>Datos: <a href="https://metaforge.app/rob-run" target="_blank" rel="noopener">metaforge.app</a> · Rob Run es de Kefir</span>
+  <span id="updated">Última actualización: —</span>
+<span class="muted" style="font-size:12px">Versión web · los datos se guardan en tu navegador</span></footer>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
