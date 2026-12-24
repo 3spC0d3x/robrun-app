@@ -1,4 +1,9 @@
-# Rob Run · GhostKit (web)
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-movil.svg">
+    <img src="assets/banner.svg" alt="Rob Run GhostKit, herramientas de fan para ROB RUN" width="100%">
+  </picture>
+</p>
 
 Herramientas de fan para **ROB RUN**: mapa, objetos, golpes, envíos, calculadora de cárcel, mesas y cargo con timers, y clan compartido.
 
